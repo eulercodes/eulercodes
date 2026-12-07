@@ -2,7 +2,7 @@
 
 **AI/ML Engineer** — Python, C/CPP · Deep Learning · Computer Vision · LLMs
 
-Tehran, Iran &nbsp;•&nbsp; [ehsanasgharzadeh.asg@gmail.com](mailto:ehsanasgharzadeh.asg@gmail.com) &nbsp;•&nbsp; [ehsanasgharzde.ir (down)](https://www.ehsanasgharzde.ir) &nbsp;•&nbsp; [LinkedIn](https://linkedin.com/in/ehsanasgharzde)
+Tehran, Iran &nbsp;•&nbsp; [ehsanasgharzadeh.asg@gmail.com](mailto:ehsanasgharzadeh.asg@gmail.com) &nbsp;•&nbsp; [LinkedIn](https://linkedin.com/in/ehsanasgharzde)
 
 ---
 
