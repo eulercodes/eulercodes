@@ -29,17 +29,6 @@ I build machine learning and vision systems and the software around them: traini
 | LLM tooling | LangChain, Gemini API |
 | Infrastructure | Docker, Git, Linux, MLflow, Weights & Biases |
 
-## Selected Projects
-
-- **[Lablee](https://github.com/eulercodes/Lablee):** Native image annotation tool in C++17 and Qt 6. Covers detection, oriented boxes, 3D cuboids, and instance segmentation, with YOLO, Pascal VOC, COCO, and DOTA import and export. Includes teacher-model auto-labeling and 32 label-aware augmentations. Ships as an AppImage, a Windows zip, and a macOS DMG through a CI release workflow.
-- **[progit](https://github.com/eulercodes/progit):** Generator for GitHub profile READMEs. Produces terminal-style SVG cards from user-supplied details, with career templates, ASCII art tuning, and GitHub Actions workflows, deployable on GitHub Pages.
-- **[inventory](https://github.com/eulercodes/inventory):** Inventory management project.
-- **[DidbaanBot](https://github.com/eulercodes/DidbaanBot):** Telegram budgeting assistant that uses a Google Sheet as its database. Includes Gemini-assisted insights, bank SMS parsing, month-end forecasting, bulk import with undo, and Jalali calendar support.
-- **[edepth](https://github.com/eulercodes/edepth):** Monocular depth estimation pipeline built on Vision Transformers.
-- **Multilingual LLM fine-tuning:** Domain-specific adaptation for Farsi, Arabic, and English.
-- **Traffic and emergency vehicle detection:** Real-time detection with YOLOv8.
-- **Persian OCR:** Digit recognition for Persian numerals, reaching 96% accuracy.
-
 ## Education
 
 - **M.Sc., Artificial Intelligence**, Kharazmi University (2025 to present)
